@@ -1,0 +1,374 @@
+body {
+  margin: 0px;
+  padding: 0px;
+}
+
+h1 {
+  color: white;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+#il img {
+  padding-left: 70px;
+  height: 50px;
+  padding-top: 15px;
+}
+
+#il {
+  display: flex;
+}
+
+#il h3 {
+  padding-top: 10px;
+}
+
+p {
+  color: white;
+}
+
+hr {
+  background-color: skyblue;
+  border: solid 1px skyblue;
+  height: 1, 5px;
+  width: 255px;
+  margin: 10px auto;
+}
+
+a {
+  border: 1px solid skyblue;
+  padding: 5px;
+  color: white;
+}
+
+#ss {
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url(./headerbg.png);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  font-size: 60%;
+}
+
+#ss p {
+  font-size: 15px;
+}
+
+#ss h1 {
+  letter-spacing: 2px;
+}
+
+.si {
+  background-color: aliceblue;
+  text-align: center;
+  font-size: 15px;
+  height: 150px;
+  padding: 60px 0px;
+}
+
+
+#ed {
+  color: gray;
+}
+
+.gg {
+
+  color: black;
+  text-align: center;
+}
+
+.gg p {
+  color: #000;
+}
+
+.mgh {
+  color: aliceblue;
+
+}
+
+
+.back {
+  display: flex;
+  justify-content: space-around;
+}
+
+.pe {
+  color: #FAFBFF;
+  font-size: 7px;
+}
+
+#h {
+  background-color: white;
+  border: solid 1px white;
+  height:  5px;
+  width: 255px;
+  margin: 10px auto;
+
+}
+
+.gg {
+  text-align: center;
+ 
+}
+
+.mgg h1 {
+  color: #000;
+
+}
+
+.mgg p {
+  color: #000;
+}
+
+footer {
+  background: #f0f0f0;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.image {
+  display: flex; 
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+ 
+}
+
+.image img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+
+}
+
+
+
+
+.back {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  background-color: #ffffff;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.back div {
+  width: 250px;
+}
+
+.back img {
+  width: 70px;
+  margin-bottom: 15px;
+  padding: 40px;
+}
+
+.back h3 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  padding: 0px;
+}
+
+.back p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+  padding: 30px;
+
+}
+
+.contact {
+  margin-top: 20px;
+}
+
+.sh {
+  font-size: 35px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+
+.pe {
+  color: #ddd;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+
+
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+
+  width: 60%;
+  max-width: 400px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  font-size: 15px;
+}
+
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+
+#input5 {
+  background-color: #00aaff;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+
+#input5:hover {
+  background-color: #0088cc;
+
+  color: white;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.sh {
+  font-size: 32px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.pe {
+  color: #ddd;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.f form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.f input[type="text"],
+input[type="email"],
+textarea {
+  width: 60%;
+  max-width: 400px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  font-size: 15px;
+}
+
+.f textarea {
+  height: 120px;
+  resize: none;
+}
+
+.f input[type="checkbox"] {
+  margin-top: 10px;
+}
+
+.f input[type="submit"] {
+  background-color: #00aaff;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.f input[type="submit"]:hover {
+  background-color: #0088cc;
+}
+
+h {
+  font-size: 30px;
+}
+
+.contact input {
+  padding: 20px;
+}
+
+.contact textarea {
+  padding: 50px;
+  text-align: left;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  background-image: url(./contactbg.png);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+
+.content h2 {
+  padding: 20px;
+  color: white;
+  border-redius: 10px;
+}
+
+.contact p {
+  text-align: left;
+  color: white;
+  font-size: 18px;
+  max-width: 600px;
+}
+
+.contact input {
+  width: 80%;
+  margin: 10px 0px;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 16px;
+}
+
+.contact button {
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.contact2 button:hover {
+  background: black;
+}
+
